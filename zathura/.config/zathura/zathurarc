@@ -1,6 +1,6 @@
 set recolor
-set recolor-darkcolor "#c3c6c7"
-set recolor-lightcolor "#121112"
-set default-bg "#121112"
+set recolor-darkcolor "#e5e4db"
+set recolor-lightcolor "#0e0e15"
+set default-bg "#0e0e15"
 map i recolor
 set guioptions none

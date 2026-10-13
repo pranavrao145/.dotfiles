@@ -3,10 +3,10 @@ local Group = require("colorbuddy").Group
 local colors = require("colorbuddy").colors
 local styles = require("colorbuddy").styles
 
-Color.new("color14", "#6D8C93")
-Color.new("color2", "#AD5E4A")
-Color.new("color11", "#EB9B77")
-Color.new("foreground", "#c3c6c7")
+Color.new("color14", "#D5DAAF")
+Color.new("color2", "#6C6F86")
+Color.new("color11", "#887C90")
+Color.new("foreground", "#e5e4db")
 Color.new("comment_grey", "#797979")
 
 assert(colors ~= nil)

@@ -337,9 +337,12 @@ return require("packer").startup(function()
   -- use("Shatur/neovim-ayu")
   -- use("tjdevries/gruvbuddy.nvim")
   -- use("tjdevries/colorbuddy.vim", { tag = "dev" })
-  -- use({ "catppuccin/nvim", as = "catppuccin" })
+  use({ "catppuccin/nvim", as = "catppuccin" })
   -- use({ "vague2k/vague.nvim" })
-  use({ "maxmx03/solarized.nvim" })
+  -- use({ "maxmx03/solarized.nvim" })
+
+  -- Mason for managing LSP servers
+  use("mason-org/mason.nvim")
 
   if packer_bootstrap then
     require("packer").sync()

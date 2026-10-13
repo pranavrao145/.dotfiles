@@ -42,6 +42,10 @@ vim.opt.path = vim.o.path .. ",**"
 vim.opt.laststatus = 3
 vim.opt.winbar = "%t %m"
 
+-- Hide deprecation warnings
+vim.deprecate = function() end
+
+
 vim.cmd([[
     let &runtimepath.=',' . expand("$HOME") . '/Programming/refactoring.nvim/master'
 ]])
